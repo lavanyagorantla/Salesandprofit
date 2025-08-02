@@ -85,3 +85,15 @@ Royalties show steady QoQ growth with predictable patterns.
 
 🔄 Daily Category Revenue
 Category-level breakdown for specific weekdays (Mon, Tue, Sat) to observe intra-week patterns.
+Business Impact & Insights
+Revenue Forecasting: Seasonal spikes indicate potential for predictive modeling for future planning.
+
+Marketing Campaign Targeting: Identify peak sales months (like Q4) for stronger campaigns.
+
+Sales vs Royalties: Reinforces the need to focus on Sales as primary revenue driver but suggests optimizing Royalties for consistent growth.
+
+Operational Planning: Useful for inventory planning, staffing, and logistics during high-sales quarters.
+
+Missing Data Caution: Lack of December Royalties data should be flagged for data quality review.
+Image:
+The dashboard looklike:
