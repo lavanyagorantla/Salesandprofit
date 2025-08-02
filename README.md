@@ -96,4 +96,4 @@ Operational Planning: Useful for inventory planning, staffing, and logistics dur
 
 Missing Data Caution: Lack of December Royalties data should be flagged for data quality review.
 Image:
-The dashboard looklike:
+The dashboard looklike:https://github.com/lavanyagorantla/Salesandprofit/blob/main/salesandprofit.png
